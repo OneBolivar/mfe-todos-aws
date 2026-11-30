@@ -8,9 +8,9 @@ Se republicó la versión **1.0.1** en la nueva cuenta AWS de Jesús, usando el 
 - Página independiente: https://d29726flhx4l83.cloudfront.net/index.html
 - Stack: `mfe-todos-viewer`, región `us-east-2`.
 - Distribución: `E3JLSVTMMNJ0K7`.
-- **Pendiente para la URL integrada:** publicar el nuevo `shell/public/registry.json` en el alojamiento AWS del Shell de Juan e invalidar `/registry.json`. Guardar el archivo en GitHub no actualiza S3 automáticamente.
+- **Integración restablecida:** el 30 de noviembre se publicó el nuevo `registry.json` en el alojamiento AWS del Shell de Juan y terminó la invalidación de `/registry.json`. La página principal muestra Editor v1.0.0 y Viewer v1.0.1 activos; la selección entre ambos, el detalle y el historial se comprobaron sin errores de consola.
 
-La dirección anterior `d1uzpk097vso8n.cloudfront.net` dejó de resolver y debe sustituirse en los registros de producción.
+La dirección anterior `d1uzpk097vso8n.cloudfront.net` dejó de resolver y se sustituyó por la nueva distribución en el registro de producción.
 
 El Viewer consulta tareas e historial de auditoría con Lit y Vite. El Shell lo monta como `<todo-viewer>` y le pasa la URL de la API. Los estilos viven en el Shadow DOM y la compilación del módulo incluye Lit.
 
