@@ -1,5 +1,17 @@
 # MFE Viewer · Gestor distribuido TODO
 
+## Recuperación del 30 de noviembre de 2026
+
+Se republicó la versión **1.0.1** en la nueva cuenta AWS de Jesús, usando el mismo código funcional del Viewer. La entrada y su dependencia con hash responden HTTP 200, tienen CORS para el Shell y sus SHA-256 coinciden con la compilación guardada. El acceso directo sin credenciales a S3 devuelve 403. En navegador se comprobaron cinco tareas, selección, detalle e historial, sin crear ni modificar tareas.
+
+- Módulo: https://d29726flhx4l83.cloudfront.net/todo-viewer.js
+- Página independiente: https://d29726flhx4l83.cloudfront.net/index.html
+- Stack: `mfe-todos-viewer`, región `us-east-2`.
+- Distribución: `E3JLSVTMMNJ0K7`.
+- **Pendiente para la URL integrada:** publicar el nuevo `shell/public/registry.json` en el alojamiento AWS del Shell de Juan e invalidar `/registry.json`. Guardar el archivo en GitHub no actualiza S3 automáticamente.
+
+La dirección anterior `d1uzpk097vso8n.cloudfront.net` dejó de resolver y debe sustituirse en los registros de producción.
+
 El Viewer consulta tareas e historial de auditoría con Lit y Vite. El Shell lo monta como `<todo-viewer>` y le pasa la URL de la API. Los estilos viven en el Shadow DOM y la compilación del módulo incluye Lit.
 
 ## Desarrollo y pruebas
