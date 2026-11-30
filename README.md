@@ -8,13 +8,13 @@ Cada microfrontend es desarrollado con su propio stack tecnológico (React, Vue 
 
 ## 🚀 Acceso Rápido y Cómo Abrir la Aplicación
 
-El sistema completo se encuentra desplegado y operativo en la nube de AWS. Para utilizarlo, **no se requiere instalar ningún software ni configurar dependencias**: se accede directamente a través de cualquier navegador web moderno (Chrome, Edge, Firefox, Safari, Brave):
+**Recuperación del 30 de noviembre de 2026:** el Viewer 1.0.1 ya está publicado en su nueva cuenta AWS y se comprobaron listado, detalle e historial con la API del equipo. El registro de GitHub apunta al nuevo módulo. **Para restablecer el Viewer en el Shell público, falta publicar ese `registry.json` en el bucket del Shell de Juan e invalidar su caché.** Para utilizarlo, **no se requiere instalar ningún software ni configurar dependencias**: se accede directamente a través de cualquier navegador web moderno (Chrome, Edge, Firefox, Safari, Brave):
 
 | Entorno | Descripción | Enlace Directo |
 | :--- | :--- | :--- |
 | **🌐 Aplicación Integrada (Shell Oficial)** | **Acceso principal del usuario:** Carga el contenedor Shell en React y orquesta en la misma pantalla el Editor (Vue 3) y el Viewer (Lit). | 👉 **[https://d1ykub9gcq8bmq.cloudfront.net](https://d1ykub9gcq8bmq.cloudfront.net)** |
 | **🧪 Editor Aislado** | Página de prueba independiente del microfrontend Editor. Permite conectar manualmente una API REST y validar operaciones. | [https://d216ytiypzhucu.cloudfront.net](https://d216ytiypzhucu.cloudfront.net) |
-| **🧪 Viewer Aislado** | Página de prueba independiente del microfrontend Viewer. Permite probar consultas, filtros e historial de forma autónoma. | [https://d1uzpk097vso8n.cloudfront.net](https://d1uzpk097vso8n.cloudfront.net) |
+| **🧪 Viewer Aislado** | Página de prueba independiente del microfrontend Viewer. Permite probar consultas, filtros e historial de forma autónoma. | [https://d29726flhx4l83.cloudfront.net/index.html](https://d29726flhx4l83.cloudfront.net/index.html) |
 
 ---
 
@@ -77,7 +77,7 @@ Para comprobar la integración distribuida en vivo, sigue este recorrido:
 | :--- | :--- | :--- | :--- | :--- |
 | **Rol 1** | **Shell (Host) y Coordinación AWS** | Juan Esteban Bolívar Pacheco | React 19 + TypeScript + Vite | [https://d1ykub9gcq8bmq.cloudfront.net](https://d1ykub9gcq8bmq.cloudfront.net) |
 | **Rol 2** | **Microfrontend Editor** | Javier Ruiz | Vue 3 + Vite | [https://d216ytiypzhucu.cloudfront.net/todo-editor.js](https://d216ytiypzhucu.cloudfront.net/todo-editor.js) |
-| **Rol 3** | **Microfrontend Viewer e Historial** | Jesús Castillo | Lit 3 + Vite | [https://d1uzpk097vso8n.cloudfront.net/todo-viewer.js](https://d1uzpk097vso8n.cloudfront.net/todo-viewer.js) |
+| **Rol 3** | **Microfrontend Viewer e Historial** | Jesús Castillo | Lit 3 + Vite | [https://d29726flhx4l83.cloudfront.net/todo-viewer.js](https://d29726flhx4l83.cloudfront.net/todo-viewer.js) |
 
 ### Responsabilidades por Rol
 
@@ -103,7 +103,7 @@ Para comprobar la integración distribuida en vivo, sigue este recorrido:
   * Historial de auditoría asíncrono (`GET /todos/{id}/history`) con estrategia de reintento y sondeo (*backoff polling*) para aguardar la consistencia eventual de eventos en DynamoDB/SNS/SQS.
   * Búsqueda en tiempo real tolerante a diacríticos y filtros por estado (Todas / Pendientes / Completadas).
   * Encapsulamiento como Web Component autónomo `<todo-viewer>` con Lit en Shadow DOM.
-  * Despliegue en AWS S3 privado y CloudFront (`d1uzpk097vso8n.cloudfront.net`).
+  * Despliegue en AWS S3 privado y CloudFront (`d29726flhx4l83.cloudfront.net`).
 
 ---
 
@@ -194,7 +194,7 @@ El backend compartido fue desarrollado bajo el stack `todo-serverless-app` utili
 |                                                                                                                |
 |   +---------------------------+    +---------------------------+    +--------------------------------------+   |
 |   |   Shell (Juan Bolívar)    |    |    Editor (Javier Ruiz)   |    |       Viewer (Jesús Castillo)        |   |
-|   |  https://d1ykub...net     |    |   https://d216yt...net    |    |        https://d1uzpk...net          |   |
+|   |  https://d1ykub...net     |    |   https://d216yt...net    |    |        https://d29726...net          |   |
 |   |                           |    |                           |    |                                      |   |
 |   |     Amazon CloudFront     |    |     Amazon CloudFront     |    |          Amazon CloudFront           |   |
 |   |     (Distribución OAC)    |    |     (Distribución OAC)    |    |          (Distribución OAC)          |   |
