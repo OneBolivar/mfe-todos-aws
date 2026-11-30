@@ -1,0 +1,16 @@
+{
+  "mfes": [
+    {
+      "name": "editor",
+      "tag": "todo-editor",
+      "slot": "slot-editor",
+      "url": "https://d216ytiypzhucu.cloudfront.net/todo-editor.js"
+    },
+    {
+      "name": "viewer",
+      "tag": "todo-viewer",
+      "slot": "slot-viewer",
+      "url": "https://d29726flhx4l83.cloudfront.net/todo-viewer.js"
+    }
+  ]
+}
