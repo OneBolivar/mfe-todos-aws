@@ -8,9 +8,9 @@ Cada microfrontend es desarrollado con su propio stack tecnológico (React, Vue 
 
 ## 🚀 Acceso Rápido y Cómo Abrir la Aplicación
 
-**Para Juan:** [paso final de recuperación del Viewer](recuperacion/2026-11-30/README.md).
+**Recuperación completada:** [cambios y verificación del 30 de noviembre](recuperacion/2026-11-30/README.md).
 
-**Recuperación del 30 de noviembre de 2026:** el Viewer 1.0.1 ya está publicado en su nueva cuenta AWS y se comprobaron listado, detalle e historial con la API del equipo. El registro de GitHub apunta al nuevo módulo. **Para restablecer el Viewer en el Shell público, falta publicar ese `registry.json` en el bucket del Shell de Juan e invalidar su caché.** Para utilizarlo, **no se requiere instalar ningún software ni configurar dependencias**: se accede directamente a través de cualquier navegador web moderno (Chrome, Edge, Firefox, Safari, Brave):
+**Recuperación completada el 30 de noviembre de 2026:** el Viewer 1.0.1 está publicado en la nueva cuenta AWS de Jesús y el registro del Shell se actualizó en la cuenta de Juan, con respaldo del archivo anterior e invalidación de `/registry.json`. **La aplicación principal vuelve a cargar ambos paneles.** Se verificaron las cinco tareas existentes, selección entre Viewer y Editor, detalle e historial, sin errores en la consola del navegador. Para utilizarlo, **no se requiere instalar ningún software ni configurar dependencias**: se accede directamente a través de cualquier navegador web moderno (Chrome, Edge, Firefox, Safari, Brave):
 
 | Entorno | Descripción | Enlace Directo |
 | :--- | :--- | :--- |

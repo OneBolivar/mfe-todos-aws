@@ -12,11 +12,17 @@ El Viewer 1.0.1 quedó publicado en la nueva cuenta de Jesús (677307222383), en
 - La página independiente mostró las cinco tareas actuales, su detalle y el historial de una tarea. No se crearon, modificaron ni eliminaron tareas.
 - Shell, Editor y API compartida siguen disponibles; no hubo que reconstruirlos ni migrar datos.
 
-## Lo que falta para la página principal
+## Integración principal completada
 
-La página https://d1ykub9gcq8bmq.cloudfront.net/ todavía consulta el enlace antiguo del Viewer desde su `registry.json` publicado en AWS de Juan. Hay que actualizar ese archivo en S3 e invalidar `/registry.json` en CloudFront. La actualización de GitHub por sí sola no publica este cambio en AWS; el repositorio no tiene un flujo automático de despliegue para ello.
+El 30 de noviembre de 2026 se verificó la sesión de Juan en la cuenta terminada en **8406** y se ejecutó el script preparado. El script confirmó el nuevo módulo y su dependencia por HTTPS con CORS, identificó la distribución oficial del Shell, guardó un respaldo del registro anterior, publicó el enlace nuevo y esperó a que terminara la invalidación de `/registry.json`.
 
-## Cómo terminar desde CloudShell de Juan
+La aplicación https://d1ykub9gcq8bmq.cloudfront.net/ muestra **Editor v1.0.0 y Viewer v1.0.1 activos**. Se comprobaron las cinco tareas existentes, selección del Viewer reflejada en el Editor, detalle e historial. La consola del navegador no registró errores. La API no recibió escrituras de prueba durante esta recuperación.
+
+El registro público respondió HTTP 200 con la nueva URL y `Cache-Control: public,max-age=0,must-revalidate`. No queda pendiente la publicación del registro.
+
+## Procedimiento utilizado en CloudShell de Juan
+
+Los pasos siguientes se conservan para reproducir o revisar la actualización. Ya se completaron en la cuenta de Juan.
 
 1. Entrar en la cuenta AWS que contiene el Shell oficial y abrir CloudShell.
 2. Subir `actualizar-shell.sh` de este paquete.
